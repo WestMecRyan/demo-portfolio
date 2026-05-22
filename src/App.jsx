@@ -16,7 +16,7 @@ function App() {
           <img src={reactLogo} className="logo react" alt="React logo" />
         </a>
       </div>
-      <h1>MY AWESOME PORTFOLIO</h1>
+      <h1>Ryan's AWESOME PORTFOLIO</h1>
     </>
   )
 }
